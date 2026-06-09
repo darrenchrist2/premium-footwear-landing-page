@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SOLE — Premium Footwear</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Syne:wght@400;600;700;800&family=DM+Mono:ital,wght@0,400;1,400&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <div class="toast" id="toast">✓ Added to cart</div>
+
+  <!-- NAV -->
+  <nav id="nav">
+    <a class="logo" href="#">SOLE<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="#">New Drops</a></li>
+      <li><a href="#">Sneakers</a></li>
+      <li><a href="#">Running</a></li>
+      <li><a href="#">Lifestyle</a></li>
+      <li><a href="#">Sale</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="nav-cart" onclick="showToast('Cart opened!')">Bag (0)</button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-left">
+      <p class="hero-eyebrow">// SS 2026 Collection</p>
+      <h1 class="hero-title">
+        STEP<br><em class="filled">INTO</em><br><em>LEGEND</em>
+      </h1>
+      <p class="hero-desc">Engineered for those who move with intention. Every stitch, every sole — built for
+        performance and style that lasts a lifetime.</p>
+      <div class="hero-actions">
+        <button class="btn-primary" onclick="showToast('Exploring collection...')">Shop Now</button>
+        <button class="btn-ghost">Lookbook</button>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <div class="stat-num">200+</div>
+          <div class="stat-label">Styles</div>
+        </div>
+        <div>
+          <div class="stat-num">4.9★</div>
+          <div class="stat-label">Avg Rating</div>
+        </div>
+        <div>
+          <div class="stat-num">50K+</div>
+          <div class="stat-label">Happy Feet</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-bg-shape"></div>
+      <div class="hero-shoe-wrap">
+        <span class="hero-shoe">👟</span>
+      </div>
+      <div class="hero-tag">
+        <div class="hero-tag-label">Featured Drop</div>
+        <div class="hero-tag-price">$189</div>
+        <div class="hero-tag-name">Air Apex Pro</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-wrap">
+    <div class="marquee">
+      <span class="marquee-item">New Arrivals <span>✦</span></span>
+      <span class="marquee-item">Free Shipping Over $100 <span>✦</span></span>
+      <span class="marquee-item">SS 2026 Collection <span>✦</span></span>
+      <span class="marquee-item">Limited Edition Drops <span>✦</span></span>
+      <span class="marquee-item">30-Day Returns <span>✦</span></span>
+      <span class="marquee-item">New Arrivals <span>✦</span></span>
+      <span class="marquee-item">Free Shipping Over $100 <span>✦</span></span>
+      <span class="marquee-item">SS 2026 Collection <span>✦</span></span>
+      <span class="marquee-item">Limited Edition Drops <span>✦</span></span>
+      <span class="marquee-item">30-Day Returns <span>✦</span></span>
+    </div>
+  </div>
+
+  <!-- FEATURED -->
+  <section class="featured">
+    <div class="reveal">
+      <p class="section-label">// Fresh off the shelf</p>
+      <h2 class="section-title">FEATURED DROPS</h2>
+    </div>
+    <div class="featured-grid reveal">
+      <!-- Large card -->
+      <div class="product-card large">
+        <div class="product-img" style="background: linear-gradient(135deg,#1a1d0f,#0a0a08);">
+          <span class="product-shoe">👟</span>
+          <div class="product-overlay"><button onclick="addToCart()">Add to Cart</button></div>
+        </div>
+        <div class="product-info">
+          <span class="product-badge badge-new">New</span>
+          <div class="product-name">Air Apex Pro</div>
+          <div class="product-sub">Running / Performance</div>
+          <div class="size-row">
+            <button class="size-btn active">40</button>
+            <button class="size-btn">41</button>
+            <button class="size-btn">42</button>
+            <button class="size-btn">43</button>
+            <button class="size-btn">44</button>
+          </div>
+          <div class="product-bottom" style="margin-top:16px;">
+            <div class="product-price">$189</div>
+            <div class="product-colors">
+              <div class="color-dot active" style="background:#e8ff47;"></div>
+              <div class="color-dot" style="background:#ff5e3a;"></div>
+              <div class="color-dot" style="background:#f0ede6;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Normal cards -->
+      <div class="product-card">
+        <div class="product-img" style="height:200px; background: linear-gradient(135deg,#1a0f1a,#0a0a08);">
+          <span class="product-shoe">🥾</span>
+          <div class="product-overlay"><button onclick="addToCart()">Add to Cart</button></div>
+        </div>
+        <div class="product-info">
+          <span class="product-badge badge-hot">Hot</span>
+          <div class="product-name">Urban Hiker X</div>
+          <div class="product-sub">Lifestyle / Street</div>
+          <div class="product-bottom">
+            <div class="product-price">$134</div>
+            <div class="product-colors">
+              <div class="color-dot active" style="background:#2a1a2a;"></div>
+              <div class="color-dot" style="background:#8b4513;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-img" style="height:200px; background: linear-gradient(135deg,#0f1a1a,#0a0a08);">
+          <span class="product-shoe">👠</span>
+          <div class="product-overlay"><button onclick="addToCart()">Add to Cart</button></div>
+        </div>
+        <div class="product-info">
+          <span class="product-badge badge-sale">−30%</span>
+          <div class="product-name">Luxe Heel 5</div>
+          <div class="product-sub">Formal / Evening</div>
+          <div class="product-bottom">
+            <div>
+              <div class="product-price">$98</div>
+              <div class="product-old">$140</div>
+            </div>
+            <div class="product-colors">
+              <div class="color-dot active" style="background:#c0a060;"></div>
+              <div class="color-dot" style="background:#1a1a1a;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-img" style="height:200px; background: linear-gradient(135deg,#1a1500,#0a0a08);">
+          <span class="product-shoe">🩴</span>
+          <div class="product-overlay"><button onclick="addToCart()">Add to Cart</button></div>
+        </div>
+        <div class="product-info">
+          <span class="product-badge badge-new">New</span>
+          <div class="product-name">SandStorm 2</div>
+          <div class="product-sub">Casual / Summer</div>
+          <div class="product-bottom">
+            <div class="product-price">$64</div>
+            <div class="product-colors">
+              <div class="color-dot active" style="background:#d4a843;"></div>
+              <div class="color-dot" style="background:#e8d5c0;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-img" style="height:200px; background: linear-gradient(135deg,#1a0a0a,#0a0a08);">
+          <span class="product-shoe">⛸️</span>
+          <div class="product-overlay"><button onclick="addToCart()">Add to Cart</button></div>
+        </div>
+        <div class="product-info">
+          <span class="product-badge badge-hot">Hot</span>
+          <div class="product-name">Skate Classic</div>
+          <div class="product-sub">Street / Skate</div>
+          <div class="product-bottom">
+            <div class="product-price">$119</div>
+            <div class="product-colors">
+              <div class="color-dot active" style="background:#f0ede6;"></div>
+              <div class="color-dot" style="background:#222;"></div>
+              <div class="color-dot" style="background:#ff5e3a;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="categories">
+    <div class="reveal">
+      <p class="section-label">// Find your fit</p>
+      <h2 class="section-title">SHOP BY CATEGORY</h2>
+    </div>
+    <div class="cat-grid reveal">
+      <div class="cat-card">
+        <span class="cat-icon">🏃</span>
+        <div class="cat-name">Running</div>
+        <div class="cat-count">48 styles</div>
+      </div>
+      <div class="cat-card">
+        <span class="cat-icon">🛹</span>
+        <div class="cat-name">Street</div>
+        <div class="cat-count">62 styles</div>
+      </div>
+      <div class="cat-card">
+        <span class="cat-icon">⛰️</span>
+        <div class="cat-name">Trail</div>
+        <div class="cat-count">31 styles</div>
+      </div>
+      <div class="cat-card">
+        <span class="cat-icon">✨</span>
+        <div class="cat-name">Formal</div>
+        <div class="cat-count">27 styles</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROMO -->
+  <div class="promo reveal">
+    <div>
+      <div class="promo-title">SUMMER<br><em>HEAT</em><br>SALE</div>
+      <p class="promo-sub">Our biggest sale of the year. Limited sizes, unlimited energy. Don't sleep on this one.</p>
+    </div>
+    <div class="promo-right">
+      <div class="promo-end">Ends in 3 days</div>
+      <div class="promo-discount">30%<br>OFF</div>
+      <br>
+      <button class="btn-dark" onclick="showToast('Opening sale...')">Shop the Sale</button>
+    </div>
+  </div>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="reveal">
+      <p class="section-label">// Real people, real soles</p>
+      <h2 class="section-title">WHAT THEY SAY</h2>
+    </div>
+    <div class="review-grid reveal">
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"These aren't just shoes — they're a statement. Got stopped three times on my first wear
+          asking where I got them from."</p>
+        <div class="review-author">Marcus T.</div>
+        <div class="review-shoe">Air Apex Pro · Size 43</div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"The comfort is unreal. I do 10km runs every morning and my feet have never felt better.
+          Worth every penny."</p>
+        <div class="review-author">Priya N.</div>
+        <div class="review-shoe">Run Ultra 3 · Size 39</div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★☆</div>
+        <p class="review-text">"Ordered online, arrived in 2 days. Perfect fit, great packaging. The heel detail on the
+          Luxe is stunning in person."</p>
+        <div class="review-author">Daniela W.</div>
+        <div class="review-shoe">Luxe Heel 5 · Size 38</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <div class="newsletter reveal">
+    <p class="section-label">// Stay in the loop</p>
+    <h2 class="section-title">DROP ALERTS</h2>
+    <p>Be the first to know about new releases, exclusive sales, and limited collabs. No spam, only heat.</p>
+    <div class="nl-form">
+      <input class="nl-input" type="email" placeholder="your@email.com" id="nlInput">
+      <button class="nl-btn" onclick="subscribe()">Subscribe</button>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="logo" href="#">SOLE<span>.</span></a>
+        <p class="footer-desc">Premium footwear for those who take every step seriously. Crafted for performance,
+          designed for culture.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#">New Arrivals</a></li>
+          <li><a href="#">Sneakers</a></li>
+          <li><a href="#">Running</a></li>
+          <li><a href="#">Lifestyle</a></li>
+          <li><a href="#">Sale</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#">Size Guide</a></li>
+          <li><a href="#">Track Order</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Sustainability</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Affiliate</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2026 SOLE. All rights reserved.</div>
+      <div class="footer-social">
+        <a class="social-btn" href="#">𝕏</a>
+        <a class="social-btn" href="#">◉</a>
+        <a class="social-btn" href="#">▶</a>
+        <a class="social-btn" href="#">in</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
